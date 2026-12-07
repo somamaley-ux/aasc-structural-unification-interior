@@ -18,6 +18,10 @@ Run `lake build PreparationPublication` with the pinned Lean toolchain. The publ
 
 The original pre-5A foundation contains 1,056 project Lean modules, including accepted stages 1–4. The publication modules extend that foundation. Its original source bytes, namespaces, pinned dependencies and acceptance evidence remain available in this repository.
 
+## Stage 5A: public research checkpoint
+
+This branch adds the incomplete Standard Model construction to the same Lean project, with a separate opt-in build target. The accepted pre-5A publication remains the reference release. See [what is included, what was checked, and what remains open](stage5a/README.md).
+
 ## Coverage of the original physical task
 
 [ProjectionCoverage.lean](audit/ProjectionCoverage.lean) connects the branch classifications to a task whose candidates and required observations are specified independently. For each qualifying candidate, the coverage hypothesis requires an admitted representative giving the same answers on the entire declared domain. The file proves that a law expressed through those answers then holds for every qualifying candidate.
@@ -72,7 +76,7 @@ The source build required ProofWidgets `widgetJsAll` to be built separately usin
 
 `metadata/project.json` records exact source hashes, imports, original accepted object hashes, and source provenance. `SOURCE` in evidence is a portable placeholder for the original workspace prefix. Redacted evidence records its original SHA-256; it is a transformed copy and cannot itself match that original hash. Historical instructions and publication status in those records describe their original acceptance, not this export's authorization.
 
-Only the accepted import closure, scope evidence and dependency notices were selected. The active project, private conversation logs, credentials, raw corpus archives, PDF/manuscript collections, build caches, unrelated working trees, and 5A work are excluded. Source comments and dependency headers remain intact.
+Only the accepted import closure, scope evidence and dependency notices were selected. The active project, private conversation logs, credentials, raw corpus archives, PDF/manuscript collections, build caches, unrelated working trees, and other 5A working material are excluded. The staged 5A source closure is listed separately in the checkpoint inventory. Source comments and dependency headers remain intact.
 
 Original project material is provided for inspection without a new project-wide licence grant. See [RIGHTS.md](RIGHTS.md) for the existing rights position. Third-party material retains its own licence and copyright notices under each `vendor/packages/*/source` directory. Lean's notices are under `vendor/toolchain`. The dependency lock records upstream origins and revisions. No third-party runtime binaries are redistributed in this repository.
 
